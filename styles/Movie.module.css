@@ -1,0 +1,208 @@
+.page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, rgba(92, 124, 255, 0.12), transparent 26%),
+    radial-gradient(circle at 22% 20%, rgba(113, 227, 255, 0.08), transparent 20%);
+}
+
+.main {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+  padding: 28px 0 60px;
+}
+
+.backLink {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #c8d3e2;
+}
+
+.detailCard {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.cover {
+  position: relative;
+  min-height: 520px;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.32);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.coverImage {
+  object-fit: cover;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+}
+
+.meta h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 4vw, 3.4rem);
+}
+
+.subline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  color: #a8b8d6;
+  font-size: 0.95rem;
+}
+
+.synopsis {
+  margin: 0;
+  color: #d2dbe8;
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.infoGrid h3 {
+  margin: 0 0 8px;
+  color: #7d96ce;
+}
+
+.infoGrid p {
+  margin: 0;
+  color: #e4ecff;
+}
+
+.actionBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.editButton,
+.deleteButton,
+.form button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 999px;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.editButton {
+  background: #5c7cff;
+  color: white;
+  text-decoration: none;
+}
+
+.editButton:hover,
+.form button:hover {
+  transform: translateY(-1px);
+  background: #4361f7;
+}
+
+.deleteButton {
+  background: #ff6a6a;
+  color: white;
+}
+
+.deleteButton:hover {
+  transform: translateY(-1px);
+  background: #dc4d4d;
+}
+
+.deleteButton:disabled,
+.form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.form {
+  display: grid;
+  gap: 20px;
+  max-width: 640px;
+  background: rgba(10, 18, 34, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
+  padding: 32px;
+  border-radius: 28px;
+}
+
+.form label {
+  display: grid;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: #cbd3e3;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: #edf2fb;
+  padding: 14px 16px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: none;
+  border-color: rgba(92, 124, 255, 0.75);
+  transform: translateY(-1px);
+}
+
+.form textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+.form button {
+  width: fit-content;
+  border: none;
+  border-radius: 999px;
+  background: #5c7cff;
+  color: white;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.success,
+.error,
+.feedback {
+  font-size: 0.98rem;
+  margin: 0;
+}
+
+.success {
+  color: #89d48a;
+}
+
+.error {
+  color: #f97777;
+}
+
+@media (max-width: 860px) {
+  .detailCard {
+    grid-template-columns: 1fr;
+  }
+
+  .cover {
+    min-height: 420px;
+  }
+}
